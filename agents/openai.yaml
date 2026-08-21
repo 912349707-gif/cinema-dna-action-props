@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinema DNA 单件动作道具资产"
+  short_description: "跨集分析点名道具的状态，并生成16:9白底写实资产图"
+  default_prompt: "使用 $cinema-dna-action-props 分析我点名的这一件道具在剧本中的全部出现与状态，并按确认流程生成16:9纯白底写实资产图。"
